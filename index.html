@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Scorecard Fraude</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Calculadora de Riesgo de Fraude</h1>
+    <form id="fraudeForm" class="form-grid">
+
+      <!-- Bloque: Fecha del accidente -->
+      <fieldset class="form-section">
+        <legend>Datos del Accidente</legend>
+        
+        <label>
+          Mes:
+          <select name="Month">
+            <option value="jan">Enero</option>
+            <option value="feb">Febrero</option>
+            <option value="mar">Marzo</option>
+            <option value="apr">Abril</option>
+            <option value="may">Mayo</option>
+            <option value="jun">Junio</option>
+            <option value="jul">Julio</option>
+            <option value="aug">Agosto</option>
+            <option value="sep">Septiembre</option>
+            <option value="oct">Octubre</option>
+            <option value="nov">Noviembre</option>
+            <option value="dec">Diciembre</option>
+          </select>
+        </label>
+
+        <label>
+          Semana del mes:
+          <select name="WeekOfMonth">
+            <option value=1>Primera</option>
+            <option value=2>Segunda</option>
+            <option value=3>Tercera</option>
+            <option value=4>Cuarta</option>
+            <option value=5>Quinta</option>
+          </select>
+        </label>
+
+        <label>
+          Día de la semana:
+          <select name="DayOfWeek">
+            <option value="monday">Lunes</option>
+            <option value="tuesday">Martes</option>
+            <option value="wednesday">Miércoles</option>
+            <option value="thursday">Jueves</option>
+            <option value="friday">Viernes</option>
+            <option value="saturday">Sábado</option>
+            <option value="sunday">Domingo</option>
+          </select>
+        </label>
+
+        <label>
+          Zona del accidente:
+          <select name="AccidentArea">
+            <option value="urban">Urbana</option>
+            <option value="rural">Rural</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <!-- Bloque: Reclamo -->
+      <fieldset class="form-section">
+        <legend>Datos del Reclamo</legend>
+
+        <label>
+          Día del reclamo:
+          <select name="DayOfWeekClaimed">
+            <option value="monday">Lunes</option>
+            <option value="tuesday">Martes</option>
+            <option value="wednesday">Miércoles</option>
+            <option value="thursday">Jueves</option>
+            <option value="friday">Viernes</option>
+            <option value="otros">Sábado</option>
+            <option value="otros">Domingo</option>
+          </select>
+        </label>
+
+        <label>
+          Mes del reclamo:
+          <select name="MonthClaimed">
+            <option value="jan">Enero</option>
+            <option value="feb">Febrero</option>
+            <option value="mar">Marzo</option>
+            <option value="apr">Abril</option>
+            <option value="may">Mayo</option>
+            <option value="jun">Junio</option>
+            <option value="jul">Julio</option>
+            <option value="aug">Agosto</option>
+            <option value="sep">Septiembre</option>
+            <option value="oct">Octubre</option>
+            <option value="nov">Noviembre</option>
+            <option value="dec">Diciembre</option>
+          </select>
+        </label>
+
+        <label>
+          Semana del mes reclamo:
+          <select name="WeekOfMonthClaimed">
+            <option value=1>Primera</option>
+            <option value=2>Segunda</option>
+            <option value=3>Tercera</option>
+            <option value=4>Cuarta</option>
+            <option value=5>Quinta</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <!-- Bloque: Vehículo -->
+      <fieldset class="form-section">
+        <legend>Datos del Vehículo</legend>
+
+        <label>
+          Marca:
+          <select name="Make">
+            <option value="toyota">Toyota</option>
+            <option value="mazda">Mazda</option>
+            <option value="honda">Honda</option>
+            <option value="chevrolet">Chevrolet</option>
+            <option value="pontiac">Pontiac</option>
+            <option value="otros">Mercury</option>
+            <option value="otros">Saab</option>
+            <option value="otros">Nissan</option>
+            <option value="otros">Accura</option>
+            <option value="otros">Ford</option>
+            <option value="otros">Saturm</option>
+            <option value="otros">VW</option>
+            <option value="otros">Dodge</option>
+            <option value="otros">BMW</option>
+            <option value="otros">Porche</option>
+            <option value="otros">Jaguar</option>
+            <option value="otros">Ferrari</option>
+            <option value="otros">Mercedes</option>
+          </select>
+        </label>
+
+        <label>
+          Precio:
+          <select name="VehiclePrice">
+            <option value="less than 20000">Menos de 20,000</option>
+            <option value="20000 to 290000">20,000 a 29,000</option>
+            <option value="30000 to 39000">30,000 a 39,000</option>
+            <option value="otros">40,000 a 59,000</option>
+            <option value="otros">60,000 a 69,000</option>
+            <option value="more than 69000">Más de 69,000</option>
+          </select>
+        </label>
+
+        <label>
+          Deducible:
+          <select name="Deductible">
+            <option value="300">300</option>
+            <option value="400">400</option>
+            <option value="500">500</option>
+            <option value="700">700</option>
+          </select>
+        </label>
+
+        <label>
+          Antigüedad:
+          <select name="AgeOfVehicle">
+            <option value="otros">Nuevo</option>
+            <option value="otros">2 años</option>
+            <option value="otros">3 años</option>
+            <option value="otros">4 años</option>
+            <option value="5 years">5 años</option>
+            <option value="6 years">6 años</option>
+            <option value="7 years">7 años</option>
+            <option value="more than 7">Más de 7 años</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <!-- Bloque: Persona -->
+      <fieldset class="form-section">
+        <legend>Datos del Asegurado</legend>
+
+        <label>
+          Sexo:
+          <select name="Sex">
+            <option value="male">Hombre</option>
+            <option value="female">Mujer</option>
+          </select>
+        </label>
+
+        <label>
+          Estado civil:
+          <select name="MaritalStatus">
+            <option value="single">Soltero</option>
+            <option value="married">Casado</option>
+            <option value="otros">Viudo</option>
+            <option value="otros">Divorciado</option>
+
+          </select>
+        </label>
+
+        <label>
+          Edad:
+          <select name="AgeOfPolicyHolder">
+            <option value="otros">16 a 17</option>
+            <option value="otros">18 a 20</option>
+            <option value="otros">21 a 25</option>
+            <option value="otros">26 a 30</option>
+            <option value="31 to 35">31 a 35</option>
+            <option value="36 to 40">36 a 40</option>
+            <option value="41 to 50">41 a 50</option>
+            <option value="51 to 65">51 a 65</option>
+            <option value="otros">Más de 65</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <!-- Bloque: Póliza y Reclamos Previos -->
+      <fieldset class="form-section">
+        <legend>Póliza y Reclamos</legend>
+
+        <label>
+          Días desde el accidente:
+          <select name="DaysPolicyAccident">
+            <option value="otros">1 a 7 días</option>
+            <option value="otros">8 a 15 días</option>
+            <option value="otros">15 a 30 días</option>
+            <option value="more than 30">Más de 30 días</option>
+          </select>
+        </label>
+
+        <label>
+          Días desde el reclamo:
+          <select name="DaysPolicyClaim">
+            <option value="otros">8 a 15 días</option>
+            <option value="otros">15 a 30 días</option>
+            <option value="more than 30">Más de 30 días</option>
+          </select>
+        </label>
+
+        <label>
+          Reclamos previos:
+          <select name="PastNumberOfClaims">
+            <option value=1>1</option>
+            <option value="2 to 4">2 a 4</option>
+            <option value="more than 4">Más de 4</option>
+            <option value="none">Ninguno</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <!-- Bloque: Información adicional -->
+      <fieldset class="form-section">
+        <legend>Información Adicional</legend>
+
+        <label>
+          Reporte policial:
+          <select name="PoliceReportFiled">
+            <option value="otros">Si</option>
+            <option value="no">No</option>
+          </select>
+        </label>
+
+        <label>
+          Testigos:
+          <select name="WitnessPresent">
+            <option value="no">No</option>
+            <option value="otros">Si</option>
+          </select>
+        </label>
+
+        <label>
+          Tipo de agente:
+          <select name="AgentType">
+            <option value="otros">Interno</option>
+            <option value="external">Externo</option>
+          </select>
+        </label>
+
+        <label>
+          Número de suplementos:
+          <select name="NumberOfSuppliments">
+            <option value="1 to 2">1 a 2</option>
+            <option value="3 to 5">3 a 5</option>
+            <option value="more than 5">Más de 5</option>
+            <option value="none">Ninguno</option>
+            
+          </select>
+        </label>
+
+        <label>
+          Cambio de dirección:
+          <select name="AddressChangeClaim">
+            <option value="otros">Menos de 6 meses</option>
+            <option value="otros">1 Año</option>
+            <option value="otros">2 a 3 Años</option>
+            <option value="otros">4 a 8 Años</option>
+            <option value="no change">Sin cambio</option>
+          </select>
+        </label>
+
+        <label>
+          Número de autos:
+          <select name="NumberOfCars">
+            <option value="1 vehicle">1 vehículo</option>
+            <option value="otros">2 vehículos</option>
+            <option value="otros">3 a 4 vehículos</option>
+            <option value="otros">5 a 8 vehículos</option>
+          </select>
+        </label>
+
+        <label>
+          Año:
+          <select name="Year">
+            <option value="1994">1994</option>
+            <option value="1995">1995</option>
+            <option value="1996">1996</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <!-- Botón -->
+      <button type="submit" class="submit-btn">Calcular Riesgo</button>
+    </form>
+
+    <!-- Resultado -->
+    <section id="resultado" class="resultado"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
